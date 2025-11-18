@@ -1,0 +1,9 @@
+# Virtual Environment Folder
+.venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# CookBox data file (don't track user data)
+cookbox_recipes.json
